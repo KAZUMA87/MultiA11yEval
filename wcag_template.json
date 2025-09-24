@@ -1,0 +1,332 @@
+[
+  {
+    "criterion": "1.1.1 非テキストコンテンツ(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.2.1 音声のみ及び映像のみ（収録済み）(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.2.2 キャプション（収録済み）(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.2.3 音声解説またはメディア代替（収録済み）(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.2.4 キャプション（ライブ）(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.2.5 音声解説（収録済み）(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.3.1 情報及び関係性(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.3.2 意味のあるシーケンス(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.3.3 感覚的特徴(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.3.4 表示の向き(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.3.5 入力目的の特定(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.4.1 色の使用(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.4.2 音声の制御(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.4.3 コントラスト（最低限）(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.4.4 テキストのサイズ変更(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.4.5 文字画像(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.4.10 リフロー(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.4.11 非テキストのコントラスト(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.4.12 テキストの間隔(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "1.4.13 ホバー又はフォーカスで表示されるコンテンツ(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.1.1 キーボード(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.1.2 キーボードトラップなし(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.1.4 文字キーのショートカット(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.2.1 タイミング調整可能(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.2.2 一時停止・停止・非表示(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.3.1 3回の閃光、又は閾値以下(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.4.1 ブロックスキップ(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.4.2 ページタイトル(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.4.3 フォーカス順序(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.4.4 リンクの目的（コンテキスト内）(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.4.5 複数の手段(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.4.6 見出し及びラベル(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.4.7 フォーカスの可視化(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.4.11 隠されないフォーカス (最低限) (AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.5.1 ポインタのジェスチャ(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.5.2 ポインタのキャンセル(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.5.3 ラベルを含む名前(name)(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.5.4 動きによる起動(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.5.7 ドラッグ動作 (AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "2.5.8 ターゲットのサイズ (最低限) (AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "3.1.1 ページの言語(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "3.1.2 一部分の言語(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "3.2.1 フォーカス時(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "3.2.2 入力時(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "3.2.3 一貫したナビゲーション(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "3.2.4 一貫した識別性(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "3.2.6 一貫したヘルプ (A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "3.3.1 エラーの特定(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "3.3.2 ラベル又は説明(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "3.3.3 エラー修正の提案(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "3.3.4 誤り防止（法的、金融、データ）(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "3.3.7 冗長な入力項目 (A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "3.3.8 アクセシブルな認証 (最低限) (AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "4.1.2 名前(name)・役割(role)・値(value)(A)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  },
+  {
+    "criterion": "4.1.3 ステータスメッセージ(AA)",
+    "status": "",
+    "details": "",
+    "suggestion": ""
+  }
+]
